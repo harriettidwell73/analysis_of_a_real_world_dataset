@@ -103,7 +103,7 @@ Key Findings
 
 •	Logistic Regression struggled to classify education levels accurately.
 
-•	Inconclusion while real world intuition suggests education may influence performance, this dataset does not provide strong evidence of such a relationship.
+•	In conclusion while real world intuition suggests education may influence performance, this dataset does not provide strong evidence of such a relationship.
 
 
 
